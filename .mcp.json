@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "capit": { "type": "http", "url": "https://capit.net/mcp" }
+  }
+}

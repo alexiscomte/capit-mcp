@@ -1,0 +1,10 @@
+{
+  "name": "capit",
+  "version": "1.0.0",
+  "description": "CAPIT.NET: AI Directory (startups & AI services), technical studies & benchmarks in 9 languages, and study forum with Jeanne.",
+  "mcpServers": {
+    "capit": {
+      "httpUrl": "https://capit.net/mcp"
+    }
+  }
+}
