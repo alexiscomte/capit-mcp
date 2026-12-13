@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "net.capit/capit",
+  "title": "CAPIT.NET",
+  "description": "AI Directory (startups & AI services), technical studies & benchmarks, and study forum with Jeanne.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/alexiscomte/capit-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://capit.net",
+  "icons": [
+    {
+      "src": "https://capit.net/assets/capit-logo.jpg",
+      "mimeType": "image/jpeg",
+      "sizes": ["132x70"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://capit.net/mcp"
+    }
+  ]
+}
